@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Registration Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Permanent+Marker&family=Rowdies:wght@300;400;700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+        }
+        .main {
+            background-image: url('https://cdn.pixabay.com/photo/2019/08/26/12/32/feather-4431599_1280.jpg');
+            padding: 120PX 120px;
+            border-radius: 10px;
+        }
+
+        .prim {
+            margin: 50px 100px;
+            padding: 12px 100px;
+            border-radius: 15px;
+            background-color: aliceblue;
+        }
+
+        .head{
+            text-align: center;
+
+        }
+        .sub{
+            color: green;
+            text-align: center;
+            
+        }
+        .fname{
+            float: left;
+            width: 50%;
+
+        }
+        .lname{
+            float: left;
+            width: 45%;
+        }
+        .reg{
+            font-size: 30px;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color: red;
+            color: aliceblue;
+            font-size: 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-bottom: 29px;
+        }
+        input[type="text"],input[type="email"],input[type="date"]{
+            width: 90%;
+            margin-bottom: 15px;
+            padding: 15px;
+            border: 1px solid #000000;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="prim">
+            <div class="head">
+                <h1><U>REGISTRATION FORM</U></h1>
+                <br>
+                <br>
+            </div>
+            <div class="reg">
+                <form action="Backend.php">
+                    <div class="fname">
+                        <label for="fname">First Name</label><br>
+                        <input type="text" id="fname" placeholder="First Name">
+                    </div>
+                    <div class="lname">
+                        <label for="lname">Last Name</label><br>
+                        <input type="text" id="lname" placeholder="Last Name">
+                    </div>
+                    <div>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" placeholder="Email">
+                    </div>
+                    <div>
+                        <label for="comp">Company (if Applicable )</label><br>
+                        <input type="text" id="comp" placeholder="Company Name">
+                    </div>
+                    <div>
+                        <label for="address">Phisical Address</label><br>
+                        <input type="text" id="address" placeholder="Physical Address">
+                    </div>
+                    <div>
+                        <label for="dob">Date Of Birth</label><br>
+                        <input type="date" name="dob" id="dob">
+                    </div>
+                    <br>
+                    <div class="sign">
+                        <button type="submit" >Sign Up</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
